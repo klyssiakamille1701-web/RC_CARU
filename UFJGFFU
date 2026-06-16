@@ -1,0 +1,68 @@
+import { NavigationContainer } from '@react-navigation/native';
+import { createNativeStackNavigator } from '@react-navigation/native-stack';
+
+import Tela1 from './telas/tela1';
+import Tela2 from './telas/tela2';
+import Tela3 from './telas/tela3';
+
+const Stack = createNativeStackNavigator();
+
+export default function App() {
+  return (
+    <NavigationContainer>
+      <Stack.Navigator initialRouteName="Inicio">
+        <Stack.Screen name="Inicio" component={Tela1} />
+        <Stack.Screen name=" " component={Tela2} />
+        <Stack.Screen name="SUSTENTABILIDADE" component={Tela3} />
+      </Stack.Navigator>
+    </NavigationContainer>
+  );
+}
+
+
+
+<Image source={require('../assets/fone.png')} style={estilo.ouvir}/>
+
+
+
+
+ <View style={estilo.lista1}>
+            <Text style={estilo.texto}>
+              ENTENDA COMO RECICLAR
+            </Text>
+
+
+ const [lixeiraAzulsAberto, setLixeiraAzulAbertos] = useState(false);
+const [lixeiraVermelhaAberto, setLixeiraVermelhaAbertos] = useState(false);
+const [lixeiraVerdeAberto, setLixeiraVerdeAbertos] = useState(false);
+const [lixeiraAmarelaAberto, setLixeiraAmarelaAbertos] = useState(false);
+const [lixeiraMarromAberto, setLixeiraMarromAbertos] = useState(false);
+const [lixeiraPrataAberto, setLixeiraPrataAbertos] = useState(false);
+
+
+
+const bairros = [
+    'Boa Esperança',
+    'Santa Rita',
+    'São José',
+    'Bom Jesus',
+    'Substação',
+    'Centro',
+    'Aparecida',
+    'Santo Antonio',
+    'São Benedito'
+  ];
+
+
+
+  <View style={estilo.lista}>
+          {bairros.map((bairro, index) => (
+            <TouchableOpacity
+              key={index}
+              style={estilo.botao}
+              onPress={() => navigation.navigate(' ', { nomeBairro: bairro })} 
+            >
+              <Image source={require('../assets/localizacao.png')} style={estilo.simbolo} />
+              <Text style={estilo.textoBotao}>{bairro}</Text>
+            </TouchableOpacity>
+          ))}
